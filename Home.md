@@ -1,7 +1,8 @@
-Welcome to the Selectv2 wiki!
+* Welcome to the Selectv2 wiki!
 
 Select Version 2 is a angular based directive inspired by its jquery based counterpart by siliviomoreto's bootstrap-select. Bootstrap select is a nice selectpicker made by that team on jquery we are here trying to provide the same functionality using angularjs directive using there css. 
 Somethings we need to do now are
+
 1.  We need our own styling so that we can get away from bootstrap-select css stylesheet.
 2.  We need to make angular's data binding possible with this directive
 3.  We need to have a well managed and structured codebase
